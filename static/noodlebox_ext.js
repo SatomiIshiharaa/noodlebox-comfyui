@@ -1111,11 +1111,23 @@
       rec = d.recommendation;
     } catch (_) {}
 
+    const dismissWizard = async () => {
+      if (NB.cfg) NB.cfg.onboarding_completed = true;
+      mask.remove();
+      try { await saveNBConfig({ onboarding_completed: true }); } catch (_) {}
+    };
     const mask = createModal(
       t("欢迎使用 面条盒 · NoodleBox — 开局配置向导", "Welcome to NoodleBox — Setup Wizard"),
       "",
-      [{ label: t("稍后设置", "Skip for Now"), onClick: async () => { await saveNBConfig({ onboarding_completed: true }); mask.remove(); } }]
+      [{ label: t("稍后设置", "Skip for Now"), onClick: dismissWizard }]
     );
+    const closeX = mask.querySelector(".nb-close-x");
+    if (closeX) {
+      closeX.addEventListener("click", () => {
+        if (NB.cfg) NB.cfg.onboarding_completed = true;
+        saveNBConfig({ onboarding_completed: true }).catch(() => {});
+      });
+    }
     const bd = mask.querySelector(".nb-modal-bd");
 
     function renderRolePick() {
