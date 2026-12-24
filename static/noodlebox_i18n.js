@@ -5,9 +5,12 @@
     "生图工作台": "NoodleBox",
     "快速生图": "Generate",
     "节点画布": "Node Canvas",
+    "我的工作流": "Workflows",
     "工作流管理": "Workflows",
+    "模型开关": "Models",
     "本地模型": "Models",
     "模型管理": "Models",
+    "最近出图": "Gallery",
     "成图画廊": "Gallery",
     "历史成图": "Gallery",
     "我的收藏": "Favorites",
@@ -15,7 +18,31 @@
     "提示词历史": "Prompt History",
     "图像反推": "Image Tagger",
     "提示词润色": "Prompt Polish",
+    "保存提示词": "Saved Prompts",
     "常用词库": "Saved Prompts",
+    "本机 ComfyUI": "Local ComfyUI",
+    "上传参考图片": "Upload Reference Image",
+    "点击选择图片，或直接拖拽到页面中": "Click to select an image, or drag & drop here",
+    "也支持在本页直接按 Ctrl+V 粘贴剪贴板截图": "Or press Ctrl+V to paste a screenshot from clipboard",
+    "反推模型切换": "Tagger Model",
+    "反推详细度": "Detail Level",
+    "反推完成后自动用本地词典翻译中文核对": "Auto-translate result with local dictionary",
+    "选择图片": "Select Image",
+    "清空": "Clear",
+    "开始反推": "Start Tagging",
+    "反推结果（英文提示词）": "Tagging Result (English Prompt)",
+    "反推结果 (英文提示词)": "Tagging Result (English Prompt)",
+    "反推记录 →": "Tagger History →",
+    "一键发送到「快速生图」": "Send to Generate",
+    "复制英文": "Copy English",
+    "填入人物外观框": "Fill Appearance",
+    "追加到正向框": "Append Positive",
+    "仅填正向框": "Fill Positive",
+    "填入正+反向并去生图": "Fill Pos + Neg & Generate",
+    "填入正向框并去生图": "Fill Positive & Generate",
+    "加入到快速生图对应框": "Append to Generate",
+    "覆盖快速生图对应框": "Replace in Generate",
+    "开始润色": "Start Polish",
     "系统设置": "Settings",
     "设置": "Settings",
     "引擎未启动": "Engine Stopped",
@@ -102,6 +129,22 @@
 
   // Ordered longest-first so compound phrases translate cleanly before shorter terms
   const ZH_TO_EN_SUBSTR = [
+    ["JoyCaption GPU 加速 · 生图时自动释放显存", "JoyCaption GPU · Auto-unloads VRAM on generate"],
+    ["就绪 · 选图或粘贴截图后点击「开始反推」", "Ready · Pick or paste an image, then click Start Tagging"],
+    ["配套反向提示词（自动按画面特征生成，不含多余屏蔽词）", "Auto Negative Prompt (matched to image features)"],
+    ["配套反向提示词", "Auto Negative Prompt"],
+    ["自动按画面特征生成，不含多余屏蔽词", "matched to image features"],
+    ["超详细（强化肢体动作与人物外形）", "Ultra Detailed (pose, clothing & appearance)"],
+    ["超详细", "Ultra Detailed"],
+    ["标准详细", "Standard"],
+    ["简洁标签", "Concise Tags"],
+    ["无审查强化细节版 · GPU 加速", "Detailed Edition · GPU"],
+    ["忠实原图版 · 官方句式低温防脑补", "Faithful Edition · Low Temp"],
+    ["真人写实转译版 · 强制摄影画风", "Photorealistic Edition"],
+    ["在线视觉 API（需在「设置 > 图像反推」配置）", "Online Vision API (configure in Settings > Image Tagger)"],
+    ["在线 OpenAI 兼容 API（DeepSeek / 硅基流动 / Ollama）", "OpenAI-Compatible API (DeepSeek / SiliconFlow / Ollama)"],
+    ["中文精修与镜头视角", "CN Refinement & Camera"],
+    ["英文细节描写天花板", "EN High-Detail Prose"],
     ["不自动翻译，出图时自动拼到正向提示词最前面", "Not translated; prepended to Positive Prompt"],
     ["出图时自动按当前翻译方式英译，并拼到正向提示词开头", "Auto-translated & prepended to Positive Prompt"],
     ["支持中英混写与权重语法如", "Mixed CN/EN & weights like"],
@@ -183,6 +226,12 @@
     "搜索模型文件名…": "Search models...",
     "搜索提示词或工作流…": "Search prompts or workflows...",
     "搜索已保存的提示词或备注…": "Search saved prompts or notes...",
+    "反推生成的英文提示词将显示在这里，支持直接修改后再填入快速生图...": "Generated English prompt will appear here; edit freely before sending to Generate...",
+    "反推生成的英文提示词将显示在这里，支持直接修改后再填入快速生图…": "Generated English prompt will appear here; edit freely before sending to Generate...",
+    "反推完成后自动生成针对当前画面的反向提示词...": "Auto-generated negative prompt for this image will appear here...",
+    "反推完成后自动生成针对当前画面的反向提示词…": "Auto-generated negative prompt for this image will appear here...",
+    "润色后的提示词会显示在这里，支持修改后直接一键填入快速生图...": "Polished prompt will appear here; edit freely before sending to Generate...",
+    "润色后的提示词会显示在这里，支持修改后直接一键填入快速生图…": "Polished prompt will appear here; edit freely before sending to Generate...",
   };
 
   function applyPlaceholders(toEn) {
@@ -204,8 +253,8 @@
       const el = document.getElementById(id);
       if (el) el.setAttribute("placeholder", map[id]);
     });
-    // P2-01: Translate search input placeholders as well
-    document.querySelectorAll("input[placeholder]").forEach((inp) => {
+    // P2-01: Translate search input & textarea placeholders as well
+    document.querySelectorAll("input[placeholder], textarea[placeholder]").forEach((inp) => {
       if (!inp.dataset.nbOrigPh) inp.dataset.nbOrigPh = inp.getAttribute("placeholder") || "";
       const origPh = inp.dataset.nbOrigPh;
       if (PLACEHOLDER_MAP[origPh]) {
