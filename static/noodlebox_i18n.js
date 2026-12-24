@@ -354,11 +354,147 @@
     "导出新手 Agent 部署文件": "Export Beginner Agent Setup",
     "关闭按钮：每次询问": "Close button: Ask each time",
     "关闭按钮：最小化": "Close button: Minimize",
+    "关闭按钮：最小化窗口": "Close button: Minimize",
     "关闭按钮：直接退出": "Close button: Quit",
+    "关闭按钮：直接关闭": "Close button: Quit",
     "文生图": "Text2Img",
     "图生图与编辑": "Img2Img & Edit",
     "视频生成": "Video",
     "高清放大": "Upscale",
+
+    // Dynamic Empty States, Progress, Cards & Toasts (Codex i18n Audit)
+    "请选择工作流": "Select Workflow",
+    "缺模型": "Missing Model",
+    "未开": "Off",
+    "暂无工作流": "No Workflows",
+    "未选择文件": "No file selected",
+    "选择文件": "Choose File",
+    "翻译中…": "Translating...",
+    "翻译请求超时": "Translation timed out",
+    "排队等待中": "Queued...",
+    "执行工作流中": "Running workflow...",
+    "正在提交…": "Submitting...",
+    "提交任务": "Submit Task",
+    "准备中…": "Preparing...",
+    "全部节点完成": "All nodes finished",
+    "已发送停止指令，剩余队列已取消": "Stop sent, remaining queue cleared",
+    "已恢复提示词面板默认大小": "Prompt panel size reset",
+    "正在载入内嵌画布…": "Loading embedded canvas...",
+    "启动引擎失败，请检查 ComfyUI 日志": "Failed to start engine, check ComfyUI logs",
+    "没有匹配的工作流，点击右上角「加入新工作流」或直接拖入 .json 文件": "No matching workflows. Click Add Workflow or drop a .json file.",
+    "无外部模型依赖": "No external model dependencies",
+    "画布打开": "Open in Canvas",
+    "位置": "Folder",
+    "当前分类下没有模型": "No models in this category",
+    "暂未关联工作流": "No linked workflows",
+    "output 目录暂无可显示的生成文件": "No generated files in output folder yet",
+    "还没有收藏的图片，点击任意图片左上角的空心爱心即可收藏": "No favorites yet. Click the heart on any image to favorite it.",
+    "已收藏（点击取消）": "Favorited (click to remove)",
+    "点击收藏": "Add to Favorites",
+    "已隐藏": "Hidden",
+    "请先选择图片": "Select images first",
+    "恢复在最近出图显示": "Restore to Gallery",
+    "已移入输出目录 _trash 回收站": "Moved to output _trash",
+    "暂无支持输入图片的工作流": "No workflows accept image input",
+    "已载入全部参数与提示词": "Loaded all parameters & prompts",
+    "无法定位该图片路径": "Cannot locate image path",
+    "读取图片参数失败": "Failed to read image parameters",
+    "该图片未记录提示词": "No prompt metadata in this image",
+    "读取图片提示词失败": "Failed to read image prompts",
+    "该图片没有记录 Seed": "No Seed metadata in this image",
+    "无法调用系统看图器": "Failed to open system viewer",
+    "在左侧选择一条提示词记录，即可查看对应的全部出图与参数": "Select a prompt record on the left to view its images & parameters",
+    "左键查看大图 · 右键使用参数或打开菜单": "Left-click to zoom · Right-click for parameters/menu",
+    "人物外观英文译词": "Translated Appearance",
+    "实际送入模型的英文译词": "Translated Prompt Sent to Model",
+    "已复制提示词": "Prompt copied",
+    "暂无反推记录，在「图像反推」完成分析后会自动永久保存在这里": "No tagger history yet. Results from Image Tagger are saved here automatically.",
+    "在左侧选择一条反推记录，即可查看完整原图与中英悬停对照（永久保存，不会自动删除）": "Select a tagger record on the left to inspect the image & bilingual sync.",
+    "永久保存（仅手动删除）": "Saved permanently (manual delete only)",
+    "中英对照核对（鼠标悬停任意一句同步高亮 · 右键可查看分类）": "Bilingual Sync (hover to highlight · right-click for categories)",
+    "英文提示词": "English Prompt",
+    "WD14 同步提取细节标签": "WD14 Detail Tags",
+    "请选择、拖入或粘贴有效的图片文件": "Select, drop, or paste a valid image",
+    "图片已载入，点击「开始反推」": "Image loaded — click Start Tagging",
+    "请先上传、拖入或粘贴一张图片": "Upload, drop, or paste an image first",
+    "反推中…": "Tagging...",
+    "反推失败": "Tagging failed",
+    "反推超时或中断": "Tagging timed out or cancelled",
+    "图片反推超时，请重试": "Image tagging timed out, please retry",
+    "已复制反推英文提示词": "Copied tagged English prompt",
+    "已复制 WD14 标签": "Copied WD14 tags",
+    "待机（0 显存占用 · 点润色自动加载）": "Idle (0 VRAM · loads on demand)",
+    "已停止本地大模型并释放显存": "Local LLM stopped & VRAM freed",
+    "释放显存失败": "Failed to free VRAM",
+    "请先输入需要润色的提示词": "Enter a prompt to polish first",
+    "润色中…": "Polishing...",
+    "正在调用本地模型润色（首次切换模型加载约 6–10 秒）…": "Polishing with local model (first load ~6–10s)...",
+    "请求超时或失败，请重试": "Request timed out or failed, please retry",
+    "润色请求失败": "Polish request failed",
+    "暂无可复制的润色结果": "No polish result to copy",
+    "已复制润色结果": "Copied polish result",
+    "暂无可填入的润色结果": "No polish result to fill",
+    "退出多选": "Exit Multi-Select",
+    "请先点击选择至少一条提示词": "Select at least one prompt first",
+    "当前没有可保存的提示词内容": "No prompt content to save",
+    "请先输入提示词内容": "Enter prompt content first",
+    "已删除该条保存的提示词": "Deleted saved prompt",
+    "引擎未启动，暂无活动任务": "Engine stopped, no active tasks",
+    "当前没有正在运行或排队的任务": "No running or queued tasks",
+    "暂无任务记录": "No task records",
+    "运行中": "Running",
+    "排队中": "Queued",
+    "出错": "Error",
+    "取消当前运行任务": "Cancel Running Task",
+    "移出排队队列": "Remove from Queue",
+    "已清空全部排队任务": "Cleared all queued tasks",
+    "已复制任务提示词（含人物外观描写）": "Copied task prompt (with appearance)",
+    "已移除该条任务记录": "Removed task record",
+    "退出自由拖拽排序": "Exit Drag Reorder",
+    "已调整按钮位置": "Button order updated",
+    "已退出拖拽排序": "Exited drag reorder",
+    "已恢复默认按钮顺序": "Restored default button order",
+    "已保存新按钮顺序": "Saved new button order",
+    "标准 UI 工作流": "Standard UI Workflow",
+    "API 格式工作流": "API Format Workflow",
+    "从 PNG 原图提取 (UI)": "Extracted from PNG (UI)",
+    "从 PNG 原图提取 (API)": "Extracted from PNG (API)",
+    "支持提示词": "Prompts Supported",
+    "含高清放大": "Includes Upscale",
+    "引擎未启动，跳过自定义节点在线校验（仍可直接加入）": "Engine offline — skipped live node check (safe to import)",
+    "全部节点均已安装，可直接运行": "All nodes installed & ready",
+    "请输入工作流名称": "Enter a workflow name",
+    "正在后台启动生图引擎…": "Starting ComfyUI engine...",
+    "引擎启动中，约 10 秒就绪": "Engine starting (~10s)...",
+    "已停止生图引擎": "ComfyUI engine stopped",
+    "已从正文删除该提示词": "Removed tag from prompt",
+    "当前提示词框为空，暂无可分类内容": "Prompt box is empty",
+    "从正文中删除此段": "Remove from prompt",
+    "点击仅复制原文": "Click to copy text",
+    "已复制选中文本": "Copied selection",
+    "当前框为空": "Input is empty",
+    "已复制全部文本": "Copied all text",
+    "无法读取剪贴板，请直接按 Ctrl+V": "Cannot read clipboard — press Ctrl+V",
+    "剪贴板写入失败，已保留原内容": "Clipboard write failed, kept original text",
+    "已剪切全部（可点顶栏撤回）": "Cut all (undoable)",
+    "已清空（可点顶栏撤回）": "Cleared (undoable)",
+    "已撤销上次替换": "Undid last replacement",
+    "已智能替换同类词": "Smart-replaced matching tag",
+    "未找到同类词 · 已追加": "No match found · Appended",
+    "编辑中（已暂停关闭）": "Editing (auto-close paused)",
+    "悬停中（已暂停关闭）": "Hovering (auto-close paused)",
+    "请输入替换提示词": "Enter replacement tag",
+    "提示词已存在，未重复添加": "Tag already exists",
+    "未在目标框找到该片段": "Segment not found in target box",
+    "当前目标框为空，可直接追加此提示词": "Target box is empty — click to append",
+    "把上方金色词条拖到这里松手即可替换（或双击直接替换）": "Drop the gold tag here (or double-click) to replace",
+    "默认输出目录": "Default Output Folder",
+    "已恢复默认出图目录": "Restored default output folder",
+    "请先开启一种自动分类规则再整理": "Enable an auto-classification rule first",
+    "正在整理当前出图目录…": "Organizing output folder...",
+    "保存选中为正向提示词": "Save Selection as Positive",
+    "保存选中为外观提示词": "Save Selection as Appearance",
+    "保存选中为反向提示词": "Save Selection as Negative",
   };
 
   // Ordered longest-first so compound phrases translate cleanly before shorter terms
@@ -391,7 +527,45 @@
     ["英文细节描写天花板", "EN High-Detail Prose"],
     ["查看提示词分类", "Prompt Categories"],
     ["动作/表情/外貌", "Pose/Face/Look"],
+    ["保存路径示例：", "Save path preview: "],
+    ["关联工作流：", "Linked workflows: "],
     ["当前工作流：", "Workflow: "],
+    ["人物外观：", "Appearance: "],
+    ["工作流：", "Workflow: "],
+    ["尺寸：", "Size: "],
+    ["步数：", "Steps: "],
+    ["放大：", "Upscale: "],
+    ["出图：", "Outputs: "],
+    ["当前：", "Current: "],
+    ["已选：", "Selected: "],
+    ["已加载：", "Loaded: "],
+    ["上传失败：", "Upload failed: "],
+    ["提交失败：", "Submit failed: "],
+    ["切换失败：", "Toggle failed: "],
+    ["发送失败：", "Send failed: "],
+    ["整理失败：", "Organize failed: "],
+    ["已复制路径：", "Copied path: "],
+    ["已复制 Seed：", "Copied Seed: "],
+    ["已锁定并复制种子：", "Locked & copied seed: "],
+    ["替换详情：", "Replaced: "],
+    ["追加内容：", "Appended: "],
+    ["反推完成（", "Tagging done ("],
+    [" · 在线视觉 API）", " · Online Vision API)"],
+    [" · 纯本地离线）", " · Local Offline)"],
+    ["本地优先英译：", "Local-First Translate: "],
+    ["谷歌在线英译：", "Google Online Translate: "],
+    ["全部分类 (", "All Categories ("],
+    ["查看已隐藏 (", "Show Hidden ("],
+    ["隐藏已屏蔽项 (", "Hide Masked ("],
+    ["自定义 · ", "Custom · "],
+    ["已就绪 · ", "Ready · "],
+    ["本地缺失 · ", "Missing · "],
+    ["缺失节点 · ", "Missing nodes · "],
+    ["已开 · ", "On · "],
+    ["已关 · ", "Off · "],
+    ["缺失 · ", "Missing · "],
+    ["大小 ", "Size "],
+    ["右键可查看分类", "Right-click for categories"],
     ["人物外观描写", "Character Appearance"],
     ["LoRA 提示词 / 触发词", "LoRA Prompt / Triggers"],
     ["正向提示词 (", "Positive ("],
@@ -418,6 +592,10 @@
     "搜索模型文件名…": "Search models...",
     "搜索提示词或工作流…": "Search prompts or workflows...",
     "搜索已保存的提示词或备注…": "Search saved prompts or notes...",
+    "搜索反推英文、中文或引擎…": "Search tagger English, Chinese, or engine...",
+    "切换 ComfyUI 后端": "Switch ComfyUI Backend",
+    "释放 ComfyUI 显存": "Free ComfyUI VRAM",
+    "打开提示词分类（也可在框内右键快速呼出）": "Open Prompt Categories (or right-click inside box)",
     "反推生成的英文提示词将显示在这里，支持直接修改后再填入快速生图...": "Generated English prompt will appear here; edit freely before sending to Generate...",
     "反推生成的英文提示词将显示在这里，支持直接修改后再填入快速生图…": "Generated English prompt will appear here; edit freely before sending to Generate...",
     "反推完成后自动生成针对当前画面的反向提示词...": "Auto-generated negative prompt for this image will appear here...",
@@ -457,7 +635,7 @@
   function shouldSkipNode(p) {
     if (!p) return true;
     if (p.tagName === "SCRIPT" || p.tagName === "STYLE" || p.tagName === "TEXTAREA" || p.tagName === "INPUT") return true;
-    if (p.closest && p.closest('[translate="no"]')) return true;
+    if (p.closest && p.closest('[translate="no"], .wf-name, .wf-card-title, #genWorkflowName')) return true;
     return false;
   }
 
@@ -473,7 +651,8 @@
     }
     const trimmed = orig.trim();
     if (!trimmed) return;
-    if (/[A-Za-z]:\\/.test(trimmed) || /\.json$/i.test(trimmed)) return;
+    // Protect Windows backslash & forward-slash paths and .json filenames from translation
+    if (/[A-Za-z]:[\\/]/.test(trimmed) || /\.json$/i.test(trimmed)) return;
     if (EN_EXACT[trimmed]) {
       node.nodeValue = orig.replace(trimmed, EN_EXACT[trimmed]);
       return;
@@ -544,6 +723,21 @@
     window.dispatchEvent(new CustomEvent("noodlebox:lang-changed", { detail: { lang: currentLang } }));
   }
 
+  const _origConfirm = window.confirm.bind(window);
+  window.confirm = function (msg) {
+    if (currentLang === "en" && typeof msg === "string") {
+      const m = msg
+        .replace(/确定将选中的 (\d+) 张图片移入 .* 回收站吗？/, "Move $1 selected image(s) to output _trash?")
+        .replace(/确定将 "([^"]+)" 移入 .* 回收站吗？/, 'Move "$1" to output _trash?')
+        .replace(/将把当前出图目录中未分类的图片按所选规则归入对应子文件夹（绝不删除文件），确定继续吗？/, "Organize unclassified images in the output folder into subfolders (no files deleted). Continue?")
+        .replace(/确定重置全部记忆设置与界面偏好吗？/, "Reset all saved settings and UI preferences?")
+        .replace(/确定将工作流 "([^"]+)" 移入回收目录吗？.*/, 'Move workflow "$1" to trash folder?')
+        .replace(/确定手动删除这条反推历史记录吗？.*/, "Permanently delete this tagger history record?");
+      return _origConfirm(m);
+    }
+    return _origConfirm(msg);
+  };
+
   let _obsScheduled = false;
   const _observer = new MutationObserver(() => {
     if (currentLang !== "en" || _obsScheduled) return;
@@ -557,12 +751,13 @@
         if (shouldSkipNode(n.parentElement)) continue;
         translateTextNode(n, true);
       }
+      applyAttributes(true);
     });
   });
   if (document.body) {
-    _observer.observe(document.body, { childList: true, subtree: true });
+    _observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["placeholder", "title"] });
   } else {
-    document.addEventListener("DOMContentLoaded", () => _observer.observe(document.body, { childList: true, subtree: true }));
+    document.addEventListener("DOMContentLoaded", () => _observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["placeholder", "title"] }));
   }
 
   window.NoodleI18n = {

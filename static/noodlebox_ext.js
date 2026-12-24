@@ -1264,6 +1264,7 @@
     window.addEventListener("noodlebox:lang-changed", () => {
       updateQuickFolderDisplay();
       renderBackendSwitcher();
+      updateUndoBtn();
     });
     loadNBConfig();
   }
