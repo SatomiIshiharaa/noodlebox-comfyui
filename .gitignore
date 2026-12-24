@@ -1,0 +1,26 @@
+# Runtime user data & caches (portable mode)
+data/
+_webview_cache/
+_tagger_thumbs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Legacy personal runtime files (never commit)
+prompt_history.json
+studio_prefs.json
+tagger_history.json
+custom_prompt_dict.json
+
+# Packaging & build artifacts
+build/
+dist/
+release/
+.build_tools/
+*.spec.bak
+*.log
+.venv/
+venv/
+.DS_Store
+Thumbs.db
