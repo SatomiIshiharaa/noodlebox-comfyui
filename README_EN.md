@@ -16,6 +16,21 @@
 
 ---
 
+## Screenshots
+
+| Generate Workbench (English UI) | Image Tagger (English UI) |
+| :---: | :---: |
+| ![Generate EN](./docs/screenshots/generate_en.png) | ![Image Tagger EN](./docs/screenshots/tagger_en.png) |
+
+<details>
+<summary>More Screenshots (Simplified Chinese UI)</summary>
+
+![Image Tagger ZH](./docs/screenshots/tagger_zh.png)
+
+</details>
+
+---
+
 ## Why NoodleBox?
 
 - **Ultra-Lightweight Portable (~35 MB)**: Built with Python (`aiohttp` + `pywebview` WebView2) — no Electron bloat and no bundled PyTorch/CUDA weights. Unzip and double-click `NoodleBox.exe`; all runtime data stays inside `./data/`.

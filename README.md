@@ -16,6 +16,21 @@
 
 ---
 
+## 界面预览
+
+| 快速生图（English 原生双语） | 图像反推（简体中文） |
+| :---: | :---: |
+| ![Generate EN](./docs/screenshots/generate_en.png) | ![Image Tagger ZH](./docs/screenshots/tagger_zh.png) |
+
+<details>
+<summary>点击展开更多截图（Image Tagger English）</summary>
+
+![Image Tagger EN](./docs/screenshots/tagger_en.png)
+
+</details>
+
+---
+
 ## 为什么做面条盒（NoodleBox）？
 
 - **极轻免安装（~35 MB）**：基于 Python (`aiohttp` + `pywebview` WebView2)，不捆绑 Electron 浏览器内核、不塞入 PyTorch / CUDA / 大模型权重；解压双击 `NoodleBox.exe` 即用，所有数据保存在同级 `./data/`，删文件夹即彻底卸载。
