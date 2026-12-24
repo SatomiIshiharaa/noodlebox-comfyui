@@ -95,7 +95,7 @@
   // -------------------------------------------------------------------------
   async function loadNBConfig() {
     try {
-      const r = await fetch("/api/noodlebox/config");
+      const r = await fetch("/api/noodlebox/config", { cache: "no-store" });
       const d = await r.json();
       if (d.ok) {
         NB.cfg = d.config;
@@ -106,7 +106,9 @@
         renderBackendSwitcher();
         updateQuickFolderDisplay();
         if (window.NoodleI18n) window.NoodleI18n.apply(NB.cfg.language || "zh");
-        if (!NB.cfg.onboarding_completed) {
+        let lsDone = false;
+        try { lsDone = localStorage.getItem("nb_onboarding_done") === "1"; } catch (_) {}
+        if (!NB.cfg.onboarding_completed && !lsDone) {
           setTimeout(() => openOnboardingWizard(), 450);
         }
         if ((NB.cfg.updates || {}).auto_check) {
@@ -1111,10 +1113,14 @@
       rec = d.recommendation;
     } catch (_) {}
 
-    const dismissWizard = async () => {
+    const markOnboardingDone = () => {
       if (NB.cfg) NB.cfg.onboarding_completed = true;
+      try { localStorage.setItem("nb_onboarding_done", "1"); } catch (_) {}
+      saveNBConfig({ onboarding_completed: true }).catch(() => {});
+    };
+    const dismissWizard = () => {
+      markOnboardingDone();
       mask.remove();
-      try { await saveNBConfig({ onboarding_completed: true }); } catch (_) {}
     };
     const mask = createModal(
       t("欢迎使用 面条盒 · NoodleBox — 开局配置向导", "Welcome to NoodleBox — Setup Wizard"),
@@ -1123,10 +1129,7 @@
     );
     const closeX = mask.querySelector(".nb-close-x");
     if (closeX) {
-      closeX.addEventListener("click", () => {
-        if (NB.cfg) NB.cfg.onboarding_completed = true;
-        saveNBConfig({ onboarding_completed: true }).catch(() => {});
-      });
+      closeX.addEventListener("click", markOnboardingDone);
     }
     const bd = mask.querySelector(".nb-modal-bd");
 
