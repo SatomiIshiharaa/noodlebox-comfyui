@@ -1264,6 +1264,11 @@
     loadNBConfig();
   }
 
+  window.addEventListener("noodlebox:lang-changed", () => {
+    updateQuickFolderDisplay();
+    updateUndoBtn();
+  });
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", boot);
   } else {
