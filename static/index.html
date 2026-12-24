@@ -5456,7 +5456,7 @@ function renderGalleryGrid(tabName) {
   if (!list.length) {
     grid.innerHTML = tabName === "favorites"
       ? '<div class="empty">还没有收藏的图片，点击任意图片左上角的空心爱心即可收藏</div>'
-      : '<div class="empty">F:\\生图\\output 暂无可显示的生成文件</div>';
+      : '<div class="empty">output 目录暂无可显示的生成文件</div>';
     return;
   }
 
@@ -6675,7 +6675,7 @@ async function ctxDeleteOutput() {
   if (!confirm(`确定将 "${item.name}" 移入 output\\_trash 回收站吗？`)) return;
   const res = await apiPost("/api/delete-output", { path: item.full_path });
   if (res.ok) {
-    showToast("已移入 F:\\生图\\output\\_trash");
+    showToast("已移入输出目录 _trash 回收站");
     closeLightbox();
     await loadOutputs();
   } else {
@@ -7183,7 +7183,7 @@ async function submitCloseChoice(action) {
 }
 
 function updateClassifyPreview() {
-  const dir = (document.getElementById("setCustomOutputDir")?.value || "").trim() || "F:\\生图\\output";
+  const dir = (document.getElementById("setCustomOutputDir")?.value || "").trim() || "默认输出目录";
   const mode = document.getElementById("setClassifyMode")?.value || "category_date";
   const today = new Date().toISOString().slice(0, 10);
   let sample = dir;
