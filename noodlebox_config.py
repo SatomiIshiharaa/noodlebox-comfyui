@@ -15,7 +15,7 @@ import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
-APP_VERSION = "0.1.0"
+APP_VERSION = "0.1.1"
 APP_NAME_ZH = "面条盒 · ComfyUI 桌面工作台"
 APP_NAME_EN = "NoodleBox · ComfyUI Desktop"
 

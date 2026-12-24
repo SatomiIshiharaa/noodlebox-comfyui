@@ -61,7 +61,7 @@
 ## Quick Start
 
 ### Option 1: Portable Release (Windows 10/11, Recommended)
-1. Download `NoodleBox-v0.1.0-win64-portable.zip` from [GitHub Releases](https://github.com/SatomiIshiharaa/noodlebox-comfyui/releases).
+1. Download `NoodleBox-v0.1.1-win64-portable.zip` from [GitHub Releases](https://github.com/SatomiIshiharaa/noodlebox-comfyui/releases).
 2. Extract anywhere (keep `portable.flag` beside the exe) and double-click **`NoodleBox.exe`**.
 3. Follow the first-run wizard to connect an existing ComfyUI or run the beginner hardware check & export `NOODLEBOX_AGENT_SETUP.md`.
 

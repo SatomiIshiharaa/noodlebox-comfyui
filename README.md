@@ -62,7 +62,7 @@
 ## 快速上手
 
 ### 方式 1：直接下载免安装绿色版（推荐）
-1. 前往 [Releases 页面](https://github.com/SatomiIshiharaa/noodlebox-comfyui/releases) 下载 `NoodleBox-v0.1.0-win64-portable.zip`。
+1. 前往 [Releases 页面](https://github.com/SatomiIshiharaa/noodlebox-comfyui/releases) 下载 `NoodleBox-v0.1.1-win64-portable.zip`。
 2. 解压到任意目录（保留同级 `portable.flag`），双击 **`NoodleBox.exe`** 启动。
 3. 跟随首次启动向导：
    - **已有 ComfyUI**：选「老手」，填入 ComfyUI 地址或选择本地目录即可开始生图。
