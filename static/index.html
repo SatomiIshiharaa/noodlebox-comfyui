@@ -3378,7 +3378,7 @@
       <div style="display:flex;flex-direction:column;gap:8px;">
         <div class="setting-name">自定义出图保存位置</div>
         <div style="display:flex;gap:6px;align-items:center;">
-          <input id="setCustomOutputDir" class="field-input" type="text" placeholder="默认：F:\生图\output" autocomplete="off" spellcheck="false" onchange="saveAppSettings()" />
+          <input id="setCustomOutputDir" class="field-input" type="text" placeholder="默认：当前 ComfyUI output 目录" autocomplete="off" spellcheck="false" onchange="saveAppSettings()" />
           <button type="button" class="btn btn-sm" style="height:34px;flex-shrink:0;" onclick="pickCustomOutputDir()">选择目录</button>
           <button type="button" class="btn btn-ghost btn-sm" style="height:34px;flex-shrink:0;" title="恢复默认出图目录" onclick="resetCustomOutputDir()">默认</button>
         </div>
@@ -9653,7 +9653,7 @@ async function initApp() {
 
 initApp();
 </script>
-<script src="/static/noodlebox_i18n.js?v=3"></script>
-<script src="/static/noodlebox_ext.js?v=3"></script>
+<script src="/static/noodlebox_i18n.js?v=4"></script>
+<script src="/static/noodlebox_ext.js?v=4"></script>
 </body>
 </html>

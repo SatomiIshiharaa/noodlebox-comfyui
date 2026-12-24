@@ -1261,6 +1261,10 @@
     bindHistoryContextMenu();
     bindPngDragDrop();
     bindUnconfiguredTabGuards();
+    window.addEventListener("noodlebox:lang-changed", () => {
+      updateQuickFolderDisplay();
+      renderBackendSwitcher();
+    });
     loadNBConfig();
   }
 
